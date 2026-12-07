@@ -10,6 +10,26 @@ All notable user-visible and operator-visible changes are recorded here.
 
 ### Changed
 
+- None.
+
+### Fixed
+
+- None.
+
+### Removed
+
+- None.
+
+## [1.1.3] - 2026-12-07
+
+Notes: [docs/releases/v1.1.3.md](docs/releases/v1.1.3.md). Go toolchain go1.26.11 only.
+
+### Added
+
+- None.
+
+### Changed
+
 - Go toolchain 1.26.10 → 1.26.11 (`go.mod` `toolchain go1.26.11`,
   CI and release setup-go `go-version` 1.26.11, image
   `golang:1.26.11-alpine`, `TestDockerfileContract`, the AGENTS.md
